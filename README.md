@@ -17,9 +17,6 @@ Currently interning remotely with FlyRank AI, where I practice structured evalua
 A passionate AI/ML Engineer
 Email Me 👉 ✉️prakritibhandari555@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
-🔭 I’m currently working on: AI/ML projects
-📫 How to reach me: prakritibhandari555@gmail.com
-😄 Pronouns: Prakriti
 ## 🌐 Socials:
  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bhandari_prakritii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prakriti-bhandari-18pp) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prakritibhandari555@gmail.com) 
 
